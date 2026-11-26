@@ -1,6 +1,6 @@
 {
-  "versionCode": 122,
-  "versionName": "0.3.22",
-  "apkUrl": "https://raw.githubusercontent.com/blssebastianrogalski-jpg/apka-leki-wydania/main/apk/leki-i-woda-0.3.22.apk",
-  "notes": "Pory dnia przy leku można zaznaczać razem: tylko rano, rano i wieczór albo 3 razy dziennie."
+  "versionCode": 124,
+  "versionName": "0.3.24",
+  "apkUrl": "https://raw.githubusercontent.com/blssebastianrogalski-jpg/apka-leki-wydania/main/apk/leki-i-woda-0.3.24.apk",
+  "notes": "Własny dźwięk przypomnień o lekach: Pigułka. Wybór dźwięku (Pigułka, Dzwoneczek, Kropla, dźwięk telefonu) w Ustawieniach, osobno dla leków i wody."
 }
